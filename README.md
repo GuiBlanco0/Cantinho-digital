@@ -40,7 +40,7 @@ Este projeto foi construído como um presente e baú de memórias digital. A apl
 
 ## 📁 Estrutura do Projeto
 
-```text
+````text
 .
 ├── index.html          # Estrutura principal da página
 ├── style.css           # Estilos, variáveis e animações 3D
@@ -54,6 +54,7 @@ Este projeto foi construído como um presente e baú de memórias digital. A apl
     ├── lib3.jpeg
     ├── dentes.jpeg
     └── shop.jpeg
+````
 🚀 Como Executar o Projeto
 Clone este repositório:
 
