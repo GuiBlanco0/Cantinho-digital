@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<link rel="icon" type="image/x-icon" href="tulipas.jpg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para você</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Caveat:wght@500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <header class="hero">
+    <p class="hero-eyebrow">Feito para a minha princesinha!</p>
+    <h1 class="hero-title">Nossa coleção<br></h1>
+    <p class="hero-sub">Se cartas de amor não forem bregas. Não são cartas de amor.</p>
+  </header>
+
+  <main>
+    <section class="gallery-section" id="galeria">
+      <div class="section-head">
+        <h2>Nossos momentos</h2>
+        <p>passe o mouse por cima pra ver um segredo amor!</p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <!-- Os cards são gerados pelo script.js a partir da lista PHOTOS -->
+      </div>
+    </section>
+
+    <section class="letters-section" id="cartas">
+      <div class="section-head">
+        <h2>Cartas</h2>
+        <p>escreva algo que vai ficar guardado aqui</p>
+      </div>
+
+      <form class="letter-form" id="letter-form">
+        <div class="field">
+          <label for="letter-title">título</label>
+          <input type="text" id="letter-title" placeholder="ex: para um dia difícil" maxlength="60" required>
+        </div>
+        <div class="field">
+          <label for="letter-body">carta</label>
+          <textarea id="letter-body" rows="6" placeholder="escreva aqui o que você quiser guardar..." required></textarea>
+        </div>
+        <button type="submit" class="wax-button">
+          <span>selar e guardar</span>
+        </button>
+      </form>
+
+      <div class="letters-list" id="letters-list">
+        <!-- Envelopes salvos aparecem aqui -->
+      </div>
+
+      <p class="letters-empty" id="letters-empty">nenhuma carta guardada ainda. escreva a primeira ali em cima ↑</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>feito com amor, para Isadora Gandia.</p>
+  </footer>
+
+  <!-- Modal de leitura da carta -->
+  <div class="letter-modal" id="letter-modal" aria-hidden="true">
+    <div class="letter-modal-backdrop" id="letter-modal-backdrop"></div>
+    <div class="letter-paper" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="letter-close" id="letter-close" aria-label="fechar carta">×</button>
+      <p class="letter-date" id="modal-date"></p>
+      <h3 id="modal-title"></h3>
+      <p class="letter-text" id="modal-body"></p>
+      <button class="letter-delete" id="letter-delete">apagar esta carta</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
